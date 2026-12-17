@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-pessoas.sql
+  - include:
+      file: db/changelog/002-create-contatos.sql
+  - include:
+      file: db/changelog/003-create-endereco.sql
