@@ -23,7 +23,7 @@ As três tabelas permanecem com estrutura fixa, sendo manipuladas pela aplicaç�
 
 ## Diagrama UML
 
-![Diagrama UML do projeto cadastro-pessoas](docs/uml-diagrama.jpg)
+![Diagrama UML do projeto cadastro-pessoas](docs/uml-diagrama.png)
 
 ## Configuração local
 
