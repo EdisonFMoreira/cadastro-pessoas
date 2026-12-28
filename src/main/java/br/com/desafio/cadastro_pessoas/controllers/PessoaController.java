@@ -10,6 +10,8 @@ import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 import java.net.URI;
 import java.util.List;
 
+//Sistema RestController config
+
 @RestController
 @RequestMapping(value = "/pessoas")
 public class PessoaController {
